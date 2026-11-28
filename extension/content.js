@@ -18,7 +18,7 @@
     @keyframes float-item{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-10px) rotate(5deg)}}@media(max-width:850px){.badge{right:12px;top:78px;gap:6px}.badge button{padding:4px}.slot img{height:28px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
   </style>
   <div class="world"></div>
-  <div class="badge"><div><b>窗台农场</b><small class="mode-label">浏览中</small></div><button class="toggle" title="Alt + M">视频收纳</button><button class="saved-world" hidden></button></div>
+  <div class="badge"><div><b>星露谷风种田</b><small class="mode-label">浏览中</small></div><button class="toggle" title="Alt + M">视频收纳</button><button class="saved-world" hidden></button></div>
   <section class="capture-panel" aria-label="视频收纳" hidden><div class="capture-heading"><strong>视频收纳</strong><button class="capture-empty" aria-label="空手 · 长按收纳" aria-pressed="true">空手 · 长按收纳</button></div><div class="hotbar"></div><div class="itemname">长按网页物品收入背包</div></section>
   <div class="outline" hidden><div class="progress"></div></div>
   <div class="ghost" hidden><img alt="放置预览"><span>左键放置 · Esc 退出</span></div><div class="toast" role="status" hidden></div>`;

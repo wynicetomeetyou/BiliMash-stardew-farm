@@ -10,13 +10,13 @@
     const label=document.createElement('span');label.className='farm-title-entry-label';label.textContent=entry.textContent;
     entry.replaceChildren(label);entry.setAttribute('aria-label','进入农场');
     const error=document.createElement('p');error.className='farm-title-error';error.setAttribute('role','status');
-    const name=document.createElement('strong');name.className='farm-title-name';name.textContent='窗台农场';
+    const name=document.createElement('strong');name.className='farm-title-name';name.textContent='星露谷风种田';
     badge.prepend(logo,name);badge.append(error);
     // Existing hidden state is the authority; CSS does not start/reset a round.
     const idle='.farm-title-shell:has(.farm-entry:not([hidden])):not([data-capturing])';
     const styled=idle+'.farm-title-art-ready';
     const farming='.farm-title-shell.farm-title-art-ready:has(~ .farm-panel)';
-    badge.setAttribute('aria-label','窗台农场');
+    badge.setAttribute('aria-label','星露谷风种田');
     const style=document.createElement('style');
     style.textContent=`
       .farm-title-logo,.farm-title-name,.farm-title-error{display:none}
