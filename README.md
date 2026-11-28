@@ -1,20 +1,23 @@
 # BiliMash · 星露谷风种田
 
-你你你也想在 B 站玩《星露谷物语》吗？来 B 站首页挑张视频封面当你的第一块田。翻土、播种、浇水，等作物长成了就来收菜。
+你你你也想在 B 站玩《星露谷物语》吗？来首页挑张视频封面，当你的第一块田。翻土、播种、浇水，等长熟了就去收菜。
 
-[在 B 站观看 BiliMash 展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/)
+**[下载原样安装 ZIP（v0.5.5）](https://github.com/wynicetomeetyou/BiliMash-stardew-farm/releases/download/v0.5.5-original/BiliMash-stardew-farm-v0.5.5.zip)** · [观看 B 站展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/)
 
-## 下载与安装
+## 安装
 
-直接点 **[下载 BiliMash-window-farm-v1.0.1.zip](https://github.com/wynicetomeetyou/BiliMash-stardew-farm/releases/download/v1.0.1/BiliMash-window-farm-v1.0.1.zip)**。扩展和运行素材都在包里，解压后就能加载。你也可以在仓库右侧的 **Releases** 里打开 `v1.0.1`，到 **Assets** 找同一个文件。GitHub 自动生成的 `Source code (zip)` 供开发使用。
-
-桌面 Chrome 120 或更新版本的具体操作见 [安装与操作](安装与操作.md)。
+1. 下载上面的 ZIP 并全部解压。
+2. 在桌面 Chrome 地址栏打开 `chrome://extensions`，开启「开发者模式」。
+3. 点「加载已解压的扩展程序」，选直接含有 `manifest.json` 的文件夹。
+4. 打开或刷新 B 站。
 
 ## 怎么玩
 
-先点「进入农场」，拿起锄头，点一张视频封面翻地。从种子格选樱桃萝卜，再点刚翻好的那块田播种。浇完水就去睡觉，让作物长一长。等它熟了，右键就能收获。打开菜单还能逛种子商店、出货、钓视频，或者按关键词除草。
+打开 B 站首页，点「创建」进农场。拿起锄头，点一张视频封面翻地，再选种子播种。浇完水就去睡觉，让作物长一长。底栏的手形按钮可以看操作，「更多玩法」里还有商店、出货箱和除草设置。可选的自然语言除草需要另外配置本机模型服务。
 
 ## 从源码构建
+
+下面的步骤用于构建本仓库的 v1.0.1 源码。如果你想玩原样版，直接用上面的安装 ZIP。
 
 使用 Node.js 24 或更新版本，在仓库目录运行以下命令。运行素材在 `extension/`，构建输出为可加载的 `dist/extension`。
 
