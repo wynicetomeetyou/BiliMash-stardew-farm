@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>BiliMash</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<h1>BiliMash</h1><p class="intro">窗台农场 · 新手起步</p>
+<p><strong>先打开 B 站桌面首页，关闭弹窗，点击「进入农场」。</strong>不会操作就点底部手形图标，它会选好工具并标出该点的封面；问号图标可查看完整步骤。</p>
+<ol class="farm-start">
+  <li>选 1 锄头，左键点一张视频封面。</li>
+  <li>选 2 樱桃萝卜种子，再点同一张封面。</li>
+  <li>选 3 喷壶，点田地浇水，再点「睡觉进入下一天」。</li>
+  <li>累计 5 次浇水后过夜，右键点成熟作物收获。</li>
+  <li>点 4—9 格中的视频，左键点空白处放回；按 Esc 退出农场后打开视频。</li>
+</ol>
+<p>最多同时种3块田。右上「下雨」浇湿全场，「睡觉」推进一天。底部手形带你操作，问号看指引；设置菜单可选择田地，或从「本局待看清单」打开收获的视频。</p>
+<p class="capture-guide">进入农场后，长按未耕种的视频封面约1秒，就会收入4—9格背包。普通点击使用当前工具；已种植的田地成熟后右键收获。</p>
+<button id="toggle" hidden aria-hidden="true"></button>
+<label><input type="checkbox" id="sound"> 农场音效</label>
+<p>下雨无需先看视频。樱桃萝卜累计 5 次有水过夜后成熟，右键收获。</p>
+<button id="reset">还原全部页面与背包</button><p>每次打开或刷新首页、退出后再次进入农场，都会从第1天重新开始，上一局的田地、收成、视频背包和放置记录会清空。音乐、音效、除草关键词仍会记住。此按钮还会清空除草关键词，并立即恢复页面。</p>
+<p id="status" role="status"></p><footer>安装或更新后，请刷新已打开的 B 站页面</footer><script src="popup.js"></script><script src="prototypes/stardew-rain/popup.js"></script>
+</body></html>

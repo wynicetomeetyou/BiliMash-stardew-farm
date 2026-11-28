@@ -1,0 +1,75 @@
+{
+  "472": {
+    "DaysInPhase": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "NeedsWatering": true,
+    "HarvestMinStack": 1,
+    "HarvestMaxStack": 1,
+    "ExtraHarvestChance": 0,
+    "RegrowDays": -1,
+    "HarvestMethod": 0
+  },
+  "475": {
+    "DaysInPhase": [
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "NeedsWatering": true,
+    "HarvestMinStack": 1,
+    "HarvestMaxStack": 2,
+    "ExtraHarvestChance": 0.18,
+    "RegrowDays": -1,
+    "HarvestMethod": 0
+  },
+  "474": {
+    "DaysInPhase": [
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "NeedsWatering": true,
+    "HarvestMinStack": 1,
+    "HarvestMaxStack": 1,
+    "ExtraHarvestChance": 0,
+    "RegrowDays": -1,
+    "HarvestMethod": 0
+  },
+  "476": {
+    "DaysInPhase": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "NeedsWatering": true,
+    "HarvestMinStack": 1,
+    "HarvestMaxStack": 1,
+    "ExtraHarvestChance": 0,
+    "RegrowDays": -1,
+    "HarvestMethod": 0
+  },
+  "478": {
+    "DaysInPhase": [
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "NeedsWatering": true,
+    "HarvestMinStack": 1,
+    "HarvestMaxStack": 1,
+    "ExtraHarvestChance": 0,
+    "RegrowDays": -1,
+    "HarvestMethod": 0
+  }
+}

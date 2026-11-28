@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "anchors": {
+    "farmer": {
+      "scythe": [
+        0,
+        0
+      ]
+    }
+  },
+  "actions": {
+    "scythe": [
+      {
+        "id": "cut",
+        "space": "farmer",
+        "startMs": 0,
+        "frames": [
+          {
+            "png": "assets/farm-scythe.png",
+            "durationMs": 75,
+            "position": [
+              42,
+              19
+            ],
+            "origin": [
+              48,
+              48
+            ],
+            "scale": 0.54,
+            "rotationRad": 0.65
+          },
+          {
+            "png": "assets/farm-scythe.png",
+            "durationMs": 60,
+            "position": [
+              34,
+              28
+            ],
+            "origin": [
+              48,
+              48
+            ],
+            "scale": 0.54,
+            "rotationRad": 1.6
+          },
+          {
+            "png": "assets/farm-scythe.png",
+            "durationMs": 100,
+            "position": [
+              24,
+              39
+            ],
+            "origin": [
+              48,
+              48
+            ],
+            "scale": 0.54,
+            "rotationRad": 2.2
+          }
+        ]
+      },
+      {
+        "id": "leaves",
+        "space": "tile",
+        "startMs": 135,
+        "frames": [
+          {
+            "png": "assets/farm-clippings-0.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-clippings-1.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-clippings-2.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-clippings-3.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-clippings-4.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-clippings-5.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          }
+        ]
+      }
+    ]
+  },
+  "events": {
+    "scythe": {
+      "commitMs": 135,
+      "effectEndMs": 450
+    }
+  },
+  "sounds": {
+    "scythe": [
+      "weed-swordswipe-1",
+      "weed-swordswipe-2"
+    ],
+    "weedCut": [
+      "weed-cut"
+    ]
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "referenceTickRate": 60,
+  "anchors": {
+    "farmer": {
+      "hoe": [
+        0,
+        0
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "harvest": [
+        0,
+        0
+      ],
+      "plant": [
+        0,
+        0
+      ]
+    }
+  },
+  "actions": {
+    "hoe": [
+      {
+        "id": "hoe",
+        "space": "farmer",
+        "startMs": 0,
+        "frames": [
+          {
+            "png": "assets/farm-hoe.png",
+            "durationMs": 80,
+            "position": [
+              23,
+              15
+            ],
+            "origin": [
+              48,
+              48
+            ],
+            "scale": 0.54,
+            "rotationRad": -0.66
+          },
+          {
+            "png": "assets/farm-hoe.png",
+            "durationMs": 65,
+            "position": [
+              28,
+              22
+            ],
+            "origin": [
+              48,
+              48
+            ],
+            "scale": 0.54,
+            "rotationRad": -0.32
+          },
+          {
+            "png": "assets/farm-hoe.png",
+            "durationMs": 120,
+            "position": [
+              38,
+              39
+            ],
+            "origin": [
+              48,
+              48
+            ],
+            "scale": 0.54,
+            "rotationRad": 0.22
+          }
+        ]
+      },
+      {
+        "id": "soil",
+        "space": "tile",
+        "startMs": 145,
+        "frames": [
+          {
+            "png": "assets/farm-tilth-0.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-tilth-1.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-tilth-2.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-tilth-3.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-tilth-4.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-tilth-5.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          }
+        ]
+      }
+    ],
+    "water": [
+      {
+        "id": "spray",
+        "space": "farmer",
+        "startMs": 0,
+        "frames": [
+          {
+            "png": "assets/farm-watering-can.png",
+            "durationMs": 95,
+            "position": [
+              20,
+              21
+            ],
+            "origin": [
+              48,
+              48
+            ],
+            "scale": 0.54,
+            "rotationRad": -0.18
+          },
+          {
+            "png": "assets/farm-watering-can.png",
+            "durationMs": 245,
+            "position": [
+              20,
+              23
+            ],
+            "origin": [
+              48,
+              48
+            ],
+            "scale": 0.54,
+            "rotationRad": -0.53
+          },
+          {
+            "png": "assets/farm-watering-can.png",
+            "durationMs": 75,
+            "position": [
+              20,
+              22
+            ],
+            "origin": [
+              48,
+              48
+            ],
+            "scale": 0.54,
+            "rotationRad": 0
+          }
+        ]
+      },
+      {
+        "id": "water",
+        "space": "tile",
+        "startMs": 95,
+        "frames": [
+          {
+            "png": "assets/farm-spray-0.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-spray-1.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-spray-2.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-spray-3.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-spray-4.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-spray-5.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          }
+        ]
+      }
+    ],
+    "harvest": [
+      {
+        "id": "lift",
+        "space": "farmer",
+        "startMs": 0,
+        "frames": [
+          {
+            "png": "assets/farm-parsnip.png",
+            "durationMs": 85,
+            "position": [
+              32,
+              38
+            ],
+            "origin": [
+              48,
+              48
+            ],
+            "scale": 0.54,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-parsnip.png",
+            "durationMs": 90,
+            "position": [
+              32,
+              20
+            ],
+            "origin": [
+              48,
+              48
+            ],
+            "scale": 0.54,
+            "rotationRad": 0.16
+          },
+          {
+            "png": "assets/farm-parsnip.png",
+            "durationMs": 110,
+            "position": [
+              32,
+              10
+            ],
+            "origin": [
+              48,
+              48
+            ],
+            "scale": 0.54,
+            "rotationRad": -0.16
+          }
+        ]
+      },
+      {
+        "id": "light",
+        "space": "tile",
+        "startMs": 35,
+        "frames": [
+          {
+            "png": "assets/farm-harvest-sparks-0.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-harvest-sparks-1.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-harvest-sparks-2.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-harvest-sparks-3.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-harvest-sparks-4.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          },
+          {
+            "png": "assets/farm-harvest-sparks-5.png",
+            "durationMs": 52,
+            "position": [
+              32,
+              32
+            ],
+            "origin": [
+              32,
+              32
+            ],
+            "scale": 1,
+            "rotationRad": 0
+          }
+        ]
+      }
+    ],
+    "plant": []
+  },
+  "events": {
+    "hoe": {
+      "commitMs": 145,
+      "effectEndMs": 457
+    },
+    "water": {
+      "commitMs": 95,
+      "effectEndMs": 440
+    },
+    "harvest": {
+      "commitMs": 60,
+      "effectEndMs": 390,
+      "coinDelayMs": 170
+    },
+    "plant": {
+      "commitMs": 0,
+      "effectEndMs": 0
+    }
+  },
+  "cropShake": {
+    "initialMaxShakeRad": 0.071,
+    "startMsForWater": 110,
+    "referenceTickRate": 60,
+    "shakeRateRadPerTick": 0.023,
+    "maxShakeDecayRadPerTick": 0.003,
+    "tailRotationDivisorPerTick": 1.35,
+    "tailStopThresholdRad": 0.004
+  }
+}

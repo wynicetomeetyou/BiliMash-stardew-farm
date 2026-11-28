@@ -1,0 +1,95 @@
+{
+  "472": {
+    "id": "472",
+    "type": "parsnip",
+    "name": "樱桃萝卜",
+    "seedName": "樱桃萝卜种子",
+    "seedPrice": 22,
+    "sellPrice": 47,
+    "itemId": "crop-472",
+    "seedIcon": "farm-parsnip-seeds.png",
+    "itemIcon": "farm-parsnip.png",
+    "phases": [
+      "farm-parsnip-planted.png",
+      "farm-parsnip-phase1.png",
+      "farm-parsnip-phase2.png",
+      "farm-parsnip-phase3.png",
+      "farm-parsnip-phase4.png"
+    ]
+  },
+  "475": {
+    "id": "475",
+    "type": "potato",
+    "name": "紫薯",
+    "seedName": "紫薯种子",
+    "seedPrice": 44,
+    "sellPrice": 83,
+    "itemId": "crop-475",
+    "seedIcon": "farm-potato-seeds.png",
+    "itemIcon": "farm-potato.png",
+    "phases": [
+      "farm-potato-planted.png",
+      "farm-potato-phase1.png",
+      "farm-potato-phase2.png",
+      "farm-potato-phase3.png",
+      "farm-potato-phase4.png",
+      "farm-potato-phase5.png"
+    ]
+  },
+  "474": {
+    "id": "474",
+    "type": "cauliflower",
+    "name": "银花甘蓝",
+    "seedName": "银花甘蓝种子",
+    "seedPrice": 65,
+    "sellPrice": 138,
+    "itemId": "crop-474",
+    "seedIcon": "farm-cauliflower-seeds.png",
+    "itemIcon": "farm-cauliflower.png",
+    "phases": [
+      "farm-cauliflower-planted.png",
+      "farm-cauliflower-phase1.png",
+      "farm-cauliflower-phase2.png",
+      "farm-cauliflower-phase3.png",
+      "farm-cauliflower-phase4.png",
+      "farm-cauliflower-phase5.png"
+    ]
+  },
+  "476": {
+    "id": "476",
+    "type": "garlic",
+    "name": "香蒜",
+    "seedName": "香蒜种子",
+    "seedPrice": 28,
+    "sellPrice": 62,
+    "itemId": "crop-476",
+    "seedIcon": "farm-garlic-seeds.png",
+    "itemIcon": "farm-garlic.png",
+    "phases": [
+      "farm-garlic-planted.png",
+      "farm-garlic-phase1.png",
+      "farm-garlic-phase2.png",
+      "farm-garlic-phase3.png",
+      "farm-garlic-phase4.png"
+    ]
+  },
+  "478": {
+    "id": "478",
+    "type": "rhubarb",
+    "name": "莓茎",
+    "seedName": "莓茎种子",
+    "seedPrice": 77,
+    "sellPrice": 159,
+    "itemId": "crop-478",
+    "seedIcon": "farm-rhubarb-seeds.png",
+    "itemIcon": "farm-rhubarb.png",
+    "phases": [
+      "farm-rhubarb-planted.png",
+      "farm-rhubarb-phase1.png",
+      "farm-rhubarb-phase2.png",
+      "farm-rhubarb-phase3.png",
+      "farm-rhubarb-phase4.png",
+      "farm-rhubarb-phase5.png"
+    ]
+  }
+}
